@@ -1,10 +1,10 @@
 {
-  "name": "@alexyusomo/baileys",
+ "name": "baileys-zortrace",
   "type": "module",
   "version": "1.0.0",
-  "description": "A WebSockets library for interacting with WhatsApp Web \u2014 alexyusomo fork of Baileys",
+  "description": "A WebSockets library for interacting with WhatsApp Web \u2014 Baileys ZorTrace fork",
   "keywords": [
-    "alexyusomo",
+    "zortrace-baileys",
     "baileys",
     "whatsapp",
     "whatsapp-api",
@@ -12,13 +12,13 @@
     "wa-bot",
     "whatsapp bot"
   ],
-  "homepage": "https://github.com/alexyusomo/baileys",
+  "homepage": "https://github.com/ZorTrace/baileys",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/alexyusomo/baileys.git"
+    "url": "git+https://github.com/ZorTrace/baileys.git"
   },
   "license": "MIT",
-  "author": "alexyusomo",
+  "author": "Baileys ZorTrace",
   "main": "lib/index.js",
   "types": "lib/index.d.ts",
   "files": [
@@ -140,7 +140,7 @@
     "node": ">=20.0.0"
   },
   "bugs": {
-    "url": "https://github.com/alexyusomo/baileys/issues"
+    "url": "https://github.com/ZorTrace/baileys/issues"
   },
   "contributors": [
     "WhiskeySockets (original Baileys authors)"

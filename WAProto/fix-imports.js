@@ -78,8 +78,8 @@ try {
   })
 
   writeFileSync(filePath, content, 'utf8')
-  console.log(`✅ Fixed imports in ${filePath}`)
+  console.log(`âœ… Fixed imports in ${filePath}`)
 } catch (error) {
-  console.error(`❌ Error fixing imports: ${error.message}`)
+  console.error(`âŒ Error fixing imports: ${error.message}`)
   exit(1)
 }
