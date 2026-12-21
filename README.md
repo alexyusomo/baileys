@@ -1,4 +1,4 @@
-# Baileys ZorTrace
+# Baileys alexyusomo
 
 Fork Baileys untuk Node.js dengan pembaruan koneksi WhatsApp Web, pairing code, rich message, dan dukungan ESM.
 
@@ -28,7 +28,7 @@ Fork Baileys untuk Node.js dengan pembaruan koneksi WhatsApp Web, pairing code, 
 Install versi terbaru dari branch `main`:
 
 ```bash
-npm install baileys-zortrace
+npm install baileys-alexyusomo
 ```
 
 Agar kode lama tetap memakai nama package Baileys:
@@ -37,7 +37,7 @@ Agar kode lama tetap memakai nama package Baileys:
 {
   "type": "module",
   "dependencies": {
-    "baileys-zortrace": "baileys-zortrace"
+    "baileys-alexyusomo": "baileys-alexyusomo"
   }
 }
 ```
@@ -50,13 +50,13 @@ Setelah update, restart aplikasi. Tidak ada proses install otomatis saat bot dij
 import makeWASocket, {
   Browsers,
   useMultiFileAuthState,
-} from "baileys-zortrace";
+} from "baileys-alexyusomo";
 
 const { state, saveCreds } = await useMultiFileAuthState("auth");
 
 const client = makeWASocket({
   auth: state,
-  browser: Browsers.zortrace("Chrome"),
+  browser: Browsers.alexyusomo("Chrome"),
   printQRInTerminal: true,
 });
 
@@ -73,7 +73,7 @@ client.ev.on("messages.upsert", async ({ messages }) => {
   if (!message?.message || message.key.fromMe) return;
 
   await client.sendMessage(message.key.remoteJid, {
-    text: "Hello from Baileys ZorTrace",
+    text: "Hello from Baileys alexyusomo",
   });
 });
 ```
@@ -121,7 +121,7 @@ await client.sendRichMessage(
       messageType: 4,
       tableMetadata: {
         title: "Status",
-        rows: [{ items: ["Nama", "ZorTrace"] }, { items: ["Status", "Aktif"] }],
+        rows: [{ items: ["Nama", "alexyusomo"] }, { items: ["Status", "Aktif"] }],
       },
     },
   ],
@@ -175,7 +175,7 @@ import {
   generateWAMessage,
   generateWAMessageContent,
   generateWAMessageFromContent,
-} from "baileys-zortrace";
+} from "baileys-alexyusomo";
 ```
 
 ## Catatan Kompatibilitas
@@ -185,7 +185,7 @@ Package ini menggunakan ESM dan WAProto terbaru. Gunakan `import`, bukan `requir
 Saat update dari versi GitHub, gunakan:
 
 ```bash
-npm install baileys-zortrace --force
+npm install baileys-alexyusomo --force
 ```
 
 Gunakan `--force` hanya saat npm masih memakai cache atau commit lama.
@@ -200,6 +200,6 @@ npm test -- --runInBand
 
 ## Kredit dan Lisensi
 
-Baileys ZorTrace dibangun di atas Baileys oleh WhiskeySockets dan kontribusi komunitas. Lihat [LICENSE](LICENSE) untuk informasi lisensi lengkap.
+Baileys alexyusomo dibangun di atas Baileys oleh WhiskeySockets dan kontribusi komunitas. Lihat [LICENSE](LICENSE) untuk informasi lisensi lengkap.
 
-Repository: https://github.com/ZorTrace/baileys
+Repository: https://github.com/alexyusomo/baileys

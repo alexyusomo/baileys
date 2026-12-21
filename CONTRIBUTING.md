@@ -1,13 +1,13 @@
-# Contributing to Baileys ZorTrace
+# Contributing to Baileys alexyusomo
 
-Thanks for your interest in contributing! Baileys ZorTrace is a fork of
+Thanks for your interest in contributing! Baileys alexyusomo is a fork of
 [Baileys](https://github.com/WhiskeySockets/Baileys); contributions here follow
 similar conventions to the upstream project.
 
 ## Reporting issues
 
 - Search existing issues before opening a new one.
-- Include: Node.js version, `baileys-zortrace` version, a minimal reproduction,
+- Include: Node.js version, `baileys-alexyusomo` version, a minimal reproduction,
   and the relevant log output (with sensitive data like phone numbers redacted).
 
 ## Submitting changes
@@ -22,7 +22,7 @@ similar conventions to the upstream project.
 ## Development setup
 
 ```bash
-git clone https://github.com/ZorTrace/baileys.git
+git clone https://github.com/alexyusomo/baileys.git
 cd baileys
 npm install
 npm run build:tsc
